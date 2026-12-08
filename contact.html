@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Contact | North Star Bakery</title>
+<link href="styles.css" rel="stylesheet"/></head>
+<body>
+<header>
+<p>North Star Bakery</p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About</a></li>
+<li><a aria-current="page" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Contact and preorder requests</h1>
+<section>
+<h2>Location and opening hours</h2>
+<p>Sample location: 10 Main Street, downtown.</p>
+<p>Sample hours: Tuesday–Sunday, 7 a.m.–3 p.m.</p>
+</section>
+<section>
+<h2>Send an inquiry</h2>
+<p>Fields marked (required) must be completed.</p>
+<!-- Prototype only: no server or order processing yet. -->
+<form action="contact.html" method="post">
+<fieldset>
+<legend>Your contact information</legend>
+<p><label for="name">Name (required)</label>
+<input autocomplete="name" id="name" name="name" required="" type="text"/></p>
+<p><label for="email">Email (required)</label>
+<input autocomplete="email" id="email" name="email" required="" type="email"/></p>
+</fieldset>
+<fieldset>
+<legend>Request details</legend>
+<p><label for="request">Request type (required)</label>
+<select id="request" name="request" required="">
+<option value="">Choose a request type</option>
+<option value="preorder">Preorder</option>
+<option value="question">General question</option>
+</select></p>
+<p><label for="pickup">Preferred pickup date (if ordering)</label>
+<input id="pickup" name="pickup" type="date"/></p>
+<p><label for="details">Item details (required)</label>
+<textarea id="details" maxlength="1000" name="details" required="" rows="4"></textarea></p>
+<p><label for="allergies">Allergy notes (optional)</label>
+<textarea id="allergies" maxlength="500" name="allergies" rows="3"></textarea></p>
+</fieldset>
+<button type="submit">Submit request</button>
+</form>
+<p>This practice form does not send or confirm orders.</p>
+</section>
+</main>
+<footer>
+<p>North Star Bakery | Handmade for our community.</p>
+</footer>
+</body>
+</html>
