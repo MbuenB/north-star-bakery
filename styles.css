@@ -39,3 +39,9 @@ footer p { margin:0; }
  section { padding:1.5rem; }
  .home-row img { aspect-ratio: 3/2; object-fit:cover; }
 }
+
+.favorite-row { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.75rem; padding:.6rem 0; border-bottom:1px solid var(--peach); }
+.field-error { display:block; color:var(--brown); font-weight:bold; }
+[aria-invalid="true"] { outline:2px solid var(--brown); }
+button[aria-pressed="true"] { background:var(--peach); color:var(--charcoal); }
+#form-status { font-weight:bold; }
