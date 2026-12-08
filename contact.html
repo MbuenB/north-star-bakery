@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Contact | North Star Bakery</title>
-<link href="styles.css" rel="stylesheet"/></head>
+<link href="styles.css" rel="stylesheet"/><script src="script.js" defer></script></head>
 <body>
 <header>
 <p>North Star Bakery</p>
@@ -20,6 +20,7 @@
 </header>
 <main>
 <h1>Contact and preorder requests</h1>
+<section id="saved-panel"><h2>Your saved bakery choices</h2><p id="saved-items">No favorites saved</p><p id="storage-note">Your request type is remembered on this browser.</p><a href="products.html">Manage favorites</a></section>
 <section>
 <h2>Location and opening hours</h2>
 <p>Sample location: 10 Main Street, downtown.</p>
@@ -53,6 +54,7 @@
 <textarea id="allergies" maxlength="500" name="allergies" rows="3"></textarea></p>
 </fieldset>
 <button type="submit">Submit request</button>
+<p id="form-status" role="status"></p>
 </form>
 <p>This practice form does not send or confirm orders.</p>
 </section>
