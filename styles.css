@@ -45,3 +45,8 @@ footer p { margin:0; }
 [aria-invalid="true"] { outline:2px solid var(--brown); }
 button[aria-pressed="true"] { background:var(--peach); color:var(--charcoal); }
 #form-status { font-weight:bold; }
+
+/* Responsive image and accessible welcome-message refinements */
+.welcome-message { background:#fff1e1; padding:1rem 1.25rem; border-left:4px solid var(--peach); border-radius:.4rem; }
+.welcome-message p { margin:0; }
+@media (prefers-reduced-motion:no-preference) { a,button { transition:background-color .15s ease,color .15s ease; } }
